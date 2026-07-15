@@ -1,0 +1,28 @@
+# 虚拟环境
+venv/
+
+# 模型与数据（大文件不提交，避免暂存区/提交过大）
+# 原始数据与划分后数据
+data/
+abnormal/
+normal/
+dataset/
+
+# 训练输出（模型权重、日志等）
+outputs/
+*.pth
+*.pt
+*.ckpt
+*.log
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# 系统
+.DS_Store
